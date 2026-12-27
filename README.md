@@ -66,3 +66,7 @@ skills/grafideirskills/
 ## Üçüncü taraf
 
 `dogal-yaz` modülünün kalıp listesi, MIT lisanslı [humanizer](https://github.com/blader/humanizer) çalışmasından uyarlandı. Lisans metni: [THIRD_PARTY_LICENSE](skills/grafideirskills/moduller/dogal-yaz/THIRD_PARTY_LICENSE).
+
+## Lisans
+
+Bu repo [MIT lisansı](LICENSE) ile yayımlanır.
