@@ -54,23 +54,27 @@ Bu işler onun ölçütünün kanıtıdır. Beğendiğini söylemesi kararını 
 ## Planlama
 
 1. **Fikri tek cümleye indir.** "Sabır hakkında bir poster" konu adıdır. "Sabır, kimsenin görmediği bir ağırlığı taşımaktır" fikirdir.
-2. **İlk akla geleni ele.** Konuyu herkesin gösterdiği nesneyi ya da kalıbı bul (kum saati, ampul, kırık kalp, gülen-ağlayan maske) ve kullanma. Kullanıcı onu özellikle istediyse yeni bir anlam yükle.
+2. **İlk akla geleni ele.** Konuyu herkesin gösterdiği nesneyi ya da kalıbı bul (kum saati, ampul, kırık kalp, gülen-ağlayan maske) ve kullanma. Elenen sahnenin parçası da gelmez: kapı elendiyse kapı kolu, kapı aralığı ve oradan sızan ışık da elenmiştir. Kullanıcı onu özellikle istediyse yeni bir anlam yükle.
 3. **Fikri biçime çevir.** Fikri nesne ekleyerek değil, eldeki öğenin davranışıyla anlatmayı önce dene: kelimenin yeri, ağırlığı, boşluğu, kesilmesi, tekrar etmesi. Sahne gerekiyorsa tek nesne ya da tek figürle kur.
-4. **Tek yön seç.** Kullanıcı seçenek istediyse her birinin fikri farklı olsun; aynı fikrin üç rengi seçenek değildir.
-5. **Her kararın gerekçesini fikre bağla.** Gerekçesi "modern durur", "dikkat çeker", "şık" ise karar henüz verilmemiştir.
+4. **Yöntemi fikrin fiilinden seç.** `moduller/tasarim-gozu/references/yontemler.md` dosyasını oku, üç aday çıkar, birini al. Marka ya da seri için önceki işlerin kaydı varsa oradaki yöntemi, font türünü ve kompozisyonu tekrarlama.
+5. **Tek yön seç.** Kullanıcı seçenek istediyse her birinin fikri farklı olsun; aynı fikrin üç rengi seçenek değildir.
+6. **Her kararın gerekçesini fikre bağla.** Gerekçesi "modern durur", "dikkat çeker", "şık" ise karar henüz verilmemiştir.
 
 Renk, yazı, boşluk ve odak seçerken `moduller/tasarim-gozu/references/ilkeler.md` dosyasını oku.
 
 Cevap şu parçalardan oluşur, bu sırayla:
 
 - **Fikir:** Tek cümle.
-- **Elediğim:** Vazgeçilen ilk fikir ve nedeni, tek cümle.
-- **Kararlar:** `Karar | Değer | Neden` tablosu. Satırları: yerleşim ve boşluk, yazı, renk, odak ve göz sırası; bilerek kırılan kural varsa o da. Değerler uygulanabilir olsun: konum, oran, yazı ailesi, renk kodu.
+- **Elediğim:** Üç kısa satır: elenen sahne, birinci yöntem adayı, ikinci yöntem adayı. Her satır `ne: neden` biçiminde, en çok 12 kelime.
+- **Kararlar:** `Karar | Değer | Neden` tablosu. Satırları: yöntem, yerleşim ve boşluk, dev yazı, küçük yazı, renk, odak ve göz sırası; bilerek kırılan kural varsa o da. Değerler uygulanabilir olsun: konum, oran, yazı ailesi, renk kodu.
+- **Yapım:** Kullanıcının programında dört ile altı numaralı adım; her adımda katman, araç ve maske türü. Program bilinmiyorsa Photoshop'a göre yaz.
 - **Metin:** Görseldeki yazılar. Kullanıcının vermediği metin için yer tutucu bırak ya da "öneri" diye işaretle.
 - **Bitince bak:** Bu işin en kolay bozulacağı tek nokta.
 - **Dayanak:** Kullanılan not (varsa).
 
 Eksik bilgi yönü değiştirecekse sonda tek soru sor.
+
+Tasarım bitip kullanıcı onaylayınca, önceki işlerin kaydı tutuluyorsa yeni satırı ekle: yöntem, font türleri, teknik. Kayıt yoksa ve iş bir serinin parçasıysa kayıt açmayı tek cümleyle öner.
 
 ## Kullanıcı düzeltince
 
