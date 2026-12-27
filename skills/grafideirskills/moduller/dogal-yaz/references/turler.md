@@ -47,9 +47,12 @@ Yukarıdaki post kuralları geçerli; bunlar eklenir ve çelişirse önce gelir.
 
 **Yazmadan önce** markanın notunu, kurallarını ve varsa ses dosyasını oku. Uzunluğu, açılışı, çağrıyı ve hitabı markanın gerçek açıklamalarından al. Başka bir markanın sesini kullanma.
 
-**Cevap** kopyalanacak metindir; altında en çok iki kısa satır not olur. Not yalnızca kullanıcının yapması gerekeni söyler: örnek açıklama göndermek, boş kalan `[yer]`i doldurmak, tekrar kontrolü. Seçimlerini, sayaç ve denetim sonuçlarını anlatma. Markanın gerçek açıklamasını bulamadıysan notun biri iki üç örnek istemektir.
+**Cevap** kopyalanacak metindir; altında en çok iki kısa satır not olur. Not yalnızca kullanıcının yapması gerekeni söyler: örnek açıklama göndermek, boş kalan `[yer]`i doldurmak, tekrar kontrolü. Seçimlerini, sayaç ve denetim sonuçlarını anlatma. Markanın eski açıklamaları için:
+- Notlarda örnek varsa ona uy.
+- Notlar bu konuda bir şey demiyorsa iki üç örnek iste.
+- Notlar markanın daha önce açıklama yazmadığını söylüyorsa farklı tonda iki seçenek ver (ör. biri hüzünlü, biri alaycı) ve hangisinin markaya uyduğunu sor. Örnek isteme.
 
-**Üstünde söz olan görselin açıklaması:** Sözü okur görselde okudu. Açıklama sözün geçtiği tek bir somut anı gösterir: bir kişi, bir yer, bir hareket. En çok iki kısa cümle. Çağrı yalnızca markanın kendi gönderilerinde varsa eklenir ve tek kelimeyle ya da birini etiketleyerek cevaplanır.
+**Üstünde söz olan görselin açıklaması:** Okur sözü de sahneyi de görselde gördü. Açıklama görselde olmayan tek bir somut an ekler: o kişinin az öncesi, az sonrası ya da evdeki, işteki, sokaktaki hâli. En çok iki kısa cümle. Duruş, kıyafet, renk ve zemin görselde zaten var; cümle bunlardan birini anlatıyorsa yeni bir ayrıntıyla değiştir. Çağrı yalnızca markanın kendi gönderilerinde varsa eklenir ve tek kelimeyle ya da birini etiketleyerek cevaplanır.
 
 Önce:
 > Bazı ayrılıklar bitse de içimizde devam eder. Sen hangi vedayı hâlâ taşıyorsun? Yorumlara yaz.
