@@ -33,12 +33,7 @@ Kod incelemesinde sorunun satırını ya da fonksiyonunu göster ve düzeltmeyi 
 
 ## Görsel tasarım (logo, arayüz, afiş, sosyal medya görseli)
 
-1. **İşini yapıyor mu?** Afiş 3 saniyede ne, nerede, ne zaman sorularını cevaplıyor mu? Arayüzde kullanıcı ana işi bulabiliyor mu?
-2. **Okunabilirlik:** kontrast (metinde en az 4,5:1), küçük boyutta görünüm (logo 32 px, mobil ekran), font boyutu.
-3. **Hiyerarşi:** gözün ilk gittiği yer en önemli şey mi?
-4. **Tutarlılık:** aynı işi yapan öğeler aynı görünüyor mu, marka renkleri doğru mu?
-5. **Teknik:** baskı için çözünürlük ve renk modu, kenar boşlukları, dosya biçimi.
-6. **Estetik tercih:** en son ve "zevk meselesi" diye işaretleyerek.
+Görsel işleri `tasarim-gozu` modülü değerlendirir: `moduller/tasarim-gozu/REHBER.md`.
 
 ## Plan ve strateji (proje planı, pazarlama planı, takvim)
 

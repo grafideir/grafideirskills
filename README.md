@@ -1,6 +1,6 @@
 # Grafideir Skills
 
-Claude için Türkçe yazma, düşünme ve anlatma becerileri. 18 ayrı skill tek bir skill'de toplandı: `SKILL.md` isteği okur, işe uyan modülü açar, gerisini yüklemez.
+Claude için Türkçe yazma, düşünme, anlatma ve tasarım becerileri. 19 modül tek bir skill'de: `SKILL.md` isteği okur, işe uyan modülü açar, gerisini yüklemez.
 
 ## Modüller
 
@@ -27,6 +27,8 @@ Claude için Türkçe yazma, düşünme ve anlatma becerileri. 18 ayrı skill te
 | `egit-ve-ogret` | Konuyu seviyeye göre örnekle öğretir |
 | `kod-acikla` | Kodu, hatayı ve komutu yazılımcı olmayana anlatır |
 | `net-cevap` | Cevabı ilk cümlede verir, fazlasını atar |
+| **Tasarım** | |
+| `tasarim-gozu` | Afiş, poster, kapak ve logoyu fikre göre planlar, değerlendirir; varsa senin notlarındaki ölçüte uyar |
 
 ## Kurulum
 

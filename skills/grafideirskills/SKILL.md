@@ -1,11 +1,11 @@
 ---
 name: grafideirskills
-description: 'Türkçe yazma, düşünme ve anlatma işlerinin hepsinde kullan; 18 modülden işe uyanı seçer. Yazma: metin, post, e-posta, dilekçe, teklif, başvuru, insanlaştırma, imla düzeltme, İngilizce-Türkçe çeviri, özet, toplantı notu, sadeleştirme. Düşünme: hesap, karşılaştırma, karar, plan ve takvim, tablo ve veri yorumu, bilgi ve kaynak teyidi, fikir ya da işe dürüst geri bildirim. Anlatma: konu öğretme; kod, hata mesajı ve komut açıklama. Kullanıcı "yaz", "düzelt", "insanlaştır", "çevir", "özetle", "toparla", "sadeleştir", "bu ne demek", "hangisini seçeyim", "plan yap", "hesapla", "yorumla", "doğru mu", "emin misin", "ne düşünüyorsun", "öğret", "bu hata ne", "mail yaz", "ikna et" dediğinde; "translate", "summarize", "write an email", "review this", "explain" isteklerinde; istek belirsizken ve geri alınamaz bir adımdan önce de kullan.'
+description: 'Türkçe yazma, düşünme, anlatma ve görsel tasarım işlerinin hepsinde kullan; 19 modülden işe uyanı seçer. Yazma: metin, post, e-posta, dilekçe, teklif, başvuru, insanlaştırma, imla düzeltme, İngilizce-Türkçe çeviri, özet, toplantı notu, sadeleştirme. Düşünme: hesap, karşılaştırma, karar, plan ve takvim, tablo ve veri yorumu, bilgi ve kaynak teyidi, fikir ya da işe dürüst geri bildirim. Anlatma: konu öğretme; kod, hata mesajı ve komut açıklama. Tasarım: afiş, poster, kapak, logo, sosyal medya görseli planlama ve değerlendirme. Kullanıcı "yaz", "düzelt", "insanlaştır", "çevir", "özetle", "toparla", "sadeleştir", "bu ne demek", "hangisini seçeyim", "plan yap", "hesapla", "yorumla", "doğru mu", "emin misin", "ne düşünüyorsun", "nasıl olmuş", "tasarımı planla", "öğret", "bu hata ne", "mail yaz", "ikna et" dediğinde; "translate", "summarize", "write an email", "review this", "explain" isteklerinde; istek belirsizken ve geri alınamaz bir adımdan önce de kullan.'
 ---
 
 # Grafideir Skills
 
-Tek skill, 18 modül. Bu dosya iki iş yapar: her cevapta geçerli ortak kuralları verir ve isteği doğru modüle yönlendirir. Ayrıntı modüllerin `REHBER.md` dosyalarındadır.
+Tek skill, 19 modül. Bu dosya iki iş yapar: her cevapta geçerli ortak kuralları verir ve isteği doğru modüle yönlendirir. Ayrıntı modüllerin `REHBER.md` dosyalarındadır.
 
 ## Nasıl çalışır
 
@@ -70,6 +70,8 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 | Bir konuyu öğretme, "anlamadım", öğrencinin çözümünü kontrol | `egit-ve-ogret` |
 | Kod, hata mesajı, terminal komutu, log, ayar dosyası açıklama | `kod-acikla` |
 | Diğer sorularda cevabın biçimi ve uzunluğu | `net-cevap` |
+| **Tasarım** | |
+| Afiş, poster, kapak, logo, sosyal medya görseli ya da arayüz tasarımını planlama, değerlendirme, düzeltme | `tasarim-gozu` |
 
 ## İki modül de uyuyorsa
 
@@ -78,6 +80,7 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 - **Kod mu, sade anlatım mı, ders mi?** Kod, komut ve hata mesajında `kod-acikla`. Elde bir belge varsa `sade-anlat`. Kullanıcı konuyu öğrenmek istiyorsa `egit-ve-ogret`.
 - **E-posta mı, ikna mı?** Karşı tarafın "evet" demesi gerekiyorsa içeriği `ikna-et` kurar, konu satırı ve hitap için `iyi-eposta` eklenir. Gündelik iş e-postasında yalnızca `iyi-eposta`.
 - **Düzeltme mi, eleştiri mi?** "Düzelt" metni değiştirir (`dogal-yaz` ya da `turkce-imla`). "Nasıl olmuş" görüş ister (`durust-geri-bildirim`); istenmeden metni yeniden yazma.
+- **Görsel mi, metin mi?** Değerlendirilen şey bir görselse "nasıl olmuş" sorusu da `tasarim-gozu` işidir. Fikir, plan, metin ve kodda `durust-geri-bildirim`. Görselin içindeki yazıyı yazmak için `dogal-yaz` eklenir.
 - **"Emin misin?"** Hesapta `adim-adim-dusun`, bilgide `dogru-bilgi`, değerlendirmede `durust-geri-bildirim`.
 - **Soru sorma kuralları çatışırsa** işin kendi modülü geçerlidir: `karar-ver` ve `plan-yap` önce cevap verir, sonra sorar. Geri alınamaz adımda her zaman `iyi-soru-sor`.
 
