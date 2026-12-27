@@ -28,7 +28,7 @@ Claude için Türkçe yazma, düşünme, anlatma ve tasarım becerileri. 19 mod�
 | `kod-acikla` | Kodu, hatayı ve komutu yazılımcı olmayana anlatır |
 | `net-cevap` | Cevabı ilk cümlede verir, fazlasını atar |
 | **Tasarım** | |
-| `tasarim-gozu` | Afiş, poster, kapak ve logoyu fikre göre planlar, değerlendirir; varsa senin notlarındaki ölçüte uyar |
+| `tasarim-gozu` | Afiş, poster, kapak ve logoyu fikre göre planlar, değerlendirir, savunma metnini yazar; varsa senin notlarındaki ölçüte uyar |
 
 ## Kurulum
 

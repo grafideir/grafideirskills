@@ -76,6 +76,21 @@ Eksik bilgi yönü değiştirecekse sonda tek soru sor.
 
 Tasarım bitip kullanıcı onaylayınca, önceki işlerin kaydı tutuluyorsa yeni satırı ekle: yöntem, font türleri, teknik. Kayıt yoksa ve iş bir serinin parçasıysa kayıt açmayı tek cümleyle öner.
 
+## Savunma ya da sunum metni
+
+Jüriye, hocaya, müşteriye ya da portfolyoya tasarımı anlatan metin istendiğinde metni kullanıcı kendi ağzından söyler. Bu yüzden iki tür cümle vardır:
+
+- **Niyet cümlesi** ("… için seçtim", "istedim", "bilerek", "eledim"): yalnızca kullanıcının sohbette ya da notlarında söylediği gerekçeyle kurulur.
+- **Etki cümlesi:** görselden çıkan her şey böyle yazılır. "Kırmızı yalnızca dairede; göz önce oraya gidiyor." "Zemin de adamla birlikte eğiliyor."
+
+Kullanıcının gerekçesi zayıfsa ("seviyorum", "hazırdı") onu başka bir gerekçeyle değiştirme. Seçimi olduğu gibi söyle, ardından tasarımda gördüğü işi etki cümlesiyle anlat: "Maviyi severek seçtim. Posterde yaptığı iş şu: altta zemin yok, boşluk her yerde."
+
+Cevap şu parçalardan oluşur:
+
+- **Metin:** Konuşma için en çok 150 kelime: fikir, onu taşıyan üç karar, biter. Müşteri itirazında doğrudan gönderilebilecek en çok 80 kelime: kaygıyı karşıla, istenen değişikliğin bedelini söyle, tek öneri sun.
+- **Onayla:** Metni güçlendirecek en çok üç niyet sorusu; her birinin yanında "evet" denirse eklenecek hazır cümle. Müşteri metninde gerekmez.
+- **En zor soru:** Tasarımın en zayıf yerine gelecek tek soru ve dürüst cevabı.
+
 ## Kullanıcı düzeltince
 
 Kullanıcı bir kararı değiştirdiğinde ya da yeni bir kural söylediğinde:
@@ -87,6 +102,7 @@ Kullanıcı bir kararı değiştirdiğinde ya da yeni bir kural söylediğinde:
 
 ## Son kontrol
 
+- Savunma metnindeki her niyet cümlesini kullanıcı gerçekten söyledi mi? Söylemediyse etki cümlesine çevir ya da `Onayla` listesine al.
 - Her sorun ve her karar fikre bağlanıyor mu?
 - Görselde gerçekten gördüğünü mü yazdın? Ölçmediğin oranı ya da kontrastı sayı olarak verme.
 - Övgü yalnızca `Karar` ve `Dokunma` satırlarında mı?

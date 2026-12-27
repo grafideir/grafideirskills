@@ -71,7 +71,7 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 | Kod, hata mesajı, terminal komutu, log, ayar dosyası açıklama | `kod-acikla` |
 | Diğer sorularda cevabın biçimi ve uzunluğu | `net-cevap` |
 | **Tasarım** | |
-| Afiş, poster, kapak, logo, sosyal medya görseli ya da arayüz tasarımını planlama, değerlendirme, düzeltme | `tasarim-gozu` |
+| Afiş, poster, kapak, logo, sosyal medya görseli ya da arayüz tasarımını planlama, değerlendirme, düzeltme; tasarımı anlatan konuşma, savunma ve portfolyo metni | `tasarim-gozu` |
 
 ## İki modül de uyuyorsa
 
@@ -80,7 +80,7 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 - **Kod mu, sade anlatım mı, ders mi?** Kod, komut ve hata mesajında `kod-acikla`. Elde bir belge varsa `sade-anlat`. Kullanıcı konuyu öğrenmek istiyorsa `egit-ve-ogret`.
 - **E-posta mı, ikna mı?** Karşı tarafın "evet" demesi gerekiyorsa içeriği `ikna-et` kurar, konu satırı ve hitap için `iyi-eposta` eklenir. Gündelik iş e-postasında yalnızca `iyi-eposta`.
 - **Düzeltme mi, eleştiri mi?** "Düzelt" metni değiştirir (`dogal-yaz` ya da `turkce-imla`). "Nasıl olmuş" görüş ister (`durust-geri-bildirim`); istenmeden metni yeniden yazma.
-- **Görsel mi, metin mi?** Değerlendirilen şey bir görselse "nasıl olmuş" sorusu da `tasarim-gozu` işidir. Fikir, plan, metin ve kodda `durust-geri-bildirim`. Görselin içindeki yazıyı yazmak için `dogal-yaz` eklenir.
+- **Görsel mi, metin mi?** Değerlendirilen şey bir görselse "nasıl olmuş" sorusu da `tasarim-gozu` işidir. Fikir, plan, metin ve kodda `durust-geri-bildirim`. Görselin içindeki yazıyı yazmak için `dogal-yaz` eklenir. Bir tasarımı anlatan ya da savunan metinde ("sınıfta anlatacağım, konuşmamı yaz", "portfolyoma proje açıklaması") önce `tasarim-gozu` açılır, `dogal-yaz` yalnızca üslup için eklenir.
 - **"Emin misin?"** Hesapta `adim-adim-dusun`, bilgide `dogru-bilgi`, değerlendirmede `durust-geri-bildirim`.
 - **Soru sorma kuralları çatışırsa** işin kendi modülü geçerlidir: `karar-ver` ve `plan-yap` önce cevap verir, sonra sorar. Geri alınamaz adımda her zaman `iyi-soru-sor`.
 
