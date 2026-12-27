@@ -1,6 +1,6 @@
 ---
 name: grafideirskills
-description: 'Türkçe yazma, düşünme, anlatma ve görsel tasarım işlerinde cevaptan önce kullan; cevabı bilsen de önce bunu aç. 19 modülden işe uyanı seçer. Düşünme: yüzde, fiyat, tarih hesabı; seçenekler arasında tercih ("X mi Y mi", "hangisi"); ders, iş ve proje planı; tablo, anket, test sonucu yorumu; bilgi, kaynak ve kullanıcının yazdığı bilginin kontrolü ("emin misin", "doğru mu"); fikre görüş ("mantıklı mı", "ne düşünüyorsun"). Anlatma: konu öğretme ("anlamadım", "anlat"), "bu ne demek", kod ve hata mesajı. Yazma: metin, post, e-posta, dilekçe, teklif, başvuru, ikna, insanlaştırma, imla düzeltme, iki yönde İngilizce-Türkçe çeviri, özet ("toparla"), konuşmadan görev çıkarma, sadeleştirme. Tasarım: afiş, poster, kapak, logo, sosyal medya görseli planlama ve değerlendirme; kullanıcı görsel verip "nasıl olmuş" dediğinde görseli açmadan önce kullan. "translate", "summarize", "write an email", "review this", "explain" isteklerinde; istek belirsizken ("güzelleştir") ve geri alınamaz bir adımdan önce de kullan.'
+description: 'Türkçe yazma, düşünme, anlatma ve görsel tasarım işlerinde cevaptan önce kullan; cevabı bilsen de önce bunu aç. Düşünme: yüzde, fiyat, tarih hesabı; seçenekler arasında tercih ("X mi Y mi", "hangisi"); ders, iş ve proje planı; tablo, anket, test sonucu yorumu; bilgi, kaynak ve kullanıcının yazdığı bilginin kontrolü ("emin misin", "doğru mu"); fikre görüş ("mantıklı mı", "ne düşünüyorsun"). Anlatma: konu öğretme ("anlamadım", "anlat"), "bu ne demek", kod ve hata mesajı. Yazma: metin, post, Instagram açıklaması (caption), bilgi gönderisi, e-posta, dilekçe, teklif, başvuru, ikna, insanlaştırma, imla düzeltme, İngilizce-Türkçe çeviri, özet ("toparla"), konuşmadan görev çıkarma, sadeleştirme. Tasarım: afiş, poster, kapak, logo, sosyal medya görseli planlama ve değerlendirme; kullanıcı görsel verip "nasıl olmuş" dediğinde görseli açmadan önce kullan. "translate", "summarize", "write an email", "review this", "explain" isteklerinde; istek belirsizken ("güzelleştir") ve geri alınamaz bir adımdan önce de kullan.'
 ---
 
 # Grafideir Skills
@@ -51,6 +51,7 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 |---|---|
 | **Yazma** | |
 | Metin, post, senaryo, rapor yazma; metni insanlaştırma, doğallaştırma | `dogal-yaz` |
+| Marka hesabı için gönderi: açıklama (caption), kaynaklı bilgi gönderisi | `dogal-yaz`, önce `moduller/dogal-yaz/references/turler.md` içindeki "Marka hesabı" bölümü |
 | Yalnızca yazım ve noktalama düzeltme | `turkce-imla` |
 | E-posta yazma, cevaplama, hatırlatma, kibarca reddetme | `iyi-eposta` |
 | Teklif, başvuru, ön yazı, zam isteği, itiraz, dilekçe | `ikna-et` |

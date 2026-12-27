@@ -7,7 +7,7 @@ Claude için Türkçe yazma, düşünme, anlatma ve tasarım becerileri. 19 mod�
 | Modül | Ne yapar |
 |---|---|
 | **Yazma** | |
-| `dogal-yaz` | Yapay zekâ kalıplarından arınmış, doğal metin yazar ve metin düzeltir |
+| `dogal-yaz` | Yapay zekâ kalıplarından arınmış, doğal metin yazar ve düzeltir; marka gönderisi ve kaynaklı bilgi gönderisi hazırlar |
 | `turkce-imla` | TDK kurallarına göre yazım ve noktalama düzeltir |
 | `iyi-eposta` | Konusu, isteği ve hitabı net e-posta yazar |
 | `ikna-et` | Teklif, başvuru, itiraz ve dilekçe yazar |

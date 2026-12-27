@@ -41,6 +41,28 @@ Sonra:
 > Süreçten eskizler kaydırmada.
 > #logotasarım #grafiktasarım #markakimliği
 
+## Marka hesabı için gönderi (açıklama, bilgi gönderisi)
+
+Yukarıdaki post kuralları geçerli; bunlar eklenir ve çelişirse önce gelir.
+
+**Yazmadan önce** markanın notunu, kurallarını ve varsa ses dosyasını oku. Uzunluğu, açılışı, çağrıyı ve hitabı markanın gerçek açıklamalarından al. Başka bir markanın sesini kullanma.
+
+**Cevap** kopyalanacak metindir; altında en çok iki kısa satır not olur. Not yalnızca kullanıcının yapması gerekeni söyler: örnek açıklama göndermek, boş kalan `[yer]`i doldurmak, tekrar kontrolü. Seçimlerini, sayaç ve denetim sonuçlarını anlatma. Markanın gerçek açıklamasını bulamadıysan notun biri iki üç örnek istemektir.
+
+**Üstünde söz olan görselin açıklaması:** Sözü okur görselde okudu. Açıklama sözün geçtiği tek bir somut anı gösterir: bir kişi, bir yer, bir hareket. En çok iki kısa cümle. Çağrı yalnızca markanın kendi gönderilerinde varsa eklenir ve tek kelimeyle ya da birini etiketleyerek cevaplanır.
+
+Önce:
+> Bazı ayrılıklar bitse de içimizde devam eder. Sen hangi vedayı hâlâ taşıyorsun? Yorumlara yaz.
+
+Sonra:
+> Anahtarı geri verdi. Eli hâlâ cebinde onu arıyor.
+
+**Bilgi gönderisi (film, tarih, bilim, "biliyor muydun"):**
+1. Bilgiyi ara, sonra onu yazan sayfayı aç ve cümleyi sayfada gör. Arama sonucundaki özet kaynak sayılmaz.
+2. Metne yalnızca açtığın sayfada yazan bilgiyi koy. Sayfalar çelişiyorsa o ayrıntıyı çıkar.
+3. Metni, ardından kaynak satırını yaz: sayfanın adı ve adresi. Hiçbir sayfayı açamadıysan `[kaynak]` bırak ve "doğrulanmadı" de.
+4. Konu markanın eski gönderilerinde var mı bak. Listeyi göremediysen notta tek cümleyle söyle.
+
 ## Video senaryosu (YouTube, Reels, TikTok)
 
 - Kulak için yaz, göz için değil. Sesli oku: nefes almadan söylenemiyorsa cümleyi böl.
