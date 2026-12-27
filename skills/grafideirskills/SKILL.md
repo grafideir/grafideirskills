@@ -64,7 +64,7 @@ Kullanıcının açık isteği her zaman modül kurallarından önce gelir.
 | Plan, program, yol haritası, takvim | `plan-yap` |
 | Tablo, grafik, anket, A/B testi, istatistik yorumu | `veri-yorumla` |
 | Bilgi, kaynak, alıntı, rakam isteme ya da teyit etme | `dogru-bilgi` |
-| Fikir, metin, tasarım, kod ya da plana görüş ve eleştiri | `durust-geri-bildirim` |
+| Fikir, metin, kod ya da plana görüş ve eleştiri | `durust-geri-bildirim` |
 | Belirsiz istek; uzun ya da geri alınamaz işe başlamadan önce | `iyi-soru-sor` |
 | **Anlatma** | |
 | Bir konuyu öğretme, "anlamadım", öğrencinin çözümünü kontrol | `egit-ve-ogret` |

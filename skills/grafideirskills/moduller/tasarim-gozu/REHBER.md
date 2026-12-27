@@ -38,6 +38,19 @@ Bir gözlem şunlardan birini bozuyorsa sorundur: fikrin anlaşılması, göz s�
 
 Kullanıcı ayrıntılı döküm isterse kalan gözlemleri de ver.
 
+### Birden çok iş gelirse
+
+Her işi yukarıdaki sırayla düşün, cevabı şöyle kur:
+
+- **Karar tablosu:** `İş | Karar | Fikri taşıyan şey | Tek müdahale`. "Olmuş" olan işin son hücresi boş kalabilir.
+- **En zayıf iş:** Yalnızca onun sorunlarını tek işteki gibi yaz.
+- **Ortak yan:** İşlerin en az üçünde görülen kararlar. Her birinin yanına hangi işlerde görüldüğünü yaz.
+- **Dayanak:** Kullanılan not (varsa).
+
+### Kullanıcı beğendiği işleri gösterirse
+
+Bu işler onun ölçütünün kanıtıdır. Beğendiğini söylemesi kararını yumuşatmaz. `Ortak yan` satırlarını ölçüt adayı olarak sun ve hangisinin bilinçli olduğunu tek soruyla sor. Onaylanana kadar notlara "çıkarım, onaylanmadı" diye yaz; onaylanınca kurala çevir.
+
 ## Planlama
 
 1. **Fikri tek cümleye indir.** "Sabır hakkında bir poster" konu adıdır. "Sabır, kimsenin görmediği bir ağırlığı taşımaktır" fikirdir.
